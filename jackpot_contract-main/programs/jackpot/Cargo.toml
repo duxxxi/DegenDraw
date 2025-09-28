@@ -1,0 +1,30 @@
+[package]
+name = "jackpot"
+version = "0.1.0"
+description = "Created with Anchor"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "jackpot"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+debug = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+proc-macro2 = "=1.0.94"
+anchor-client = { version = "0.31.1", optional = true }
+anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
+orao-solana-vrf = { version = "0.6.1", default-features = false, features = [
+    "cpi",
+] }
+
+
+[dev-dependencies]
+rand = "0.8.0"

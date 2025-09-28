@@ -1,0 +1,26 @@
+[toolchain]
+
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+jackpot = "FCy1dc1TyLgnM1ZGBAQZ1NmqCk1dzsxwWSCD7JRMDK15"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "/Users/ashatsitdikov/.config/solana/id.json"
+
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/*.test.ts"
+
+[test.validator]
+url = "https://mainnet.helius-rpc.com/?api-key=b5413f5b-976e-4346-8371-91b167b171c9"
+reset = true
+
+[[test.validator.clone]]
+address = "VRFzZoJdhFWL8rkvu87LpKM3RbcVezpMEc6X5GVDr7y"

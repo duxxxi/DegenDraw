@@ -1,0 +1,1 @@
+solana program deploy target/deploy/jackpot.so -k owner.json --program-id program.json -u https://devnet.helius-rpc.com/\?api-key\=b5413f5b-976e-4346-8371-91b167b171c9  --max-sign-attempts 60 --with-compute-unit-price 3000

@@ -1,0 +1,1 @@
+npx ts-node scripts/cli.ts withdraw-treasury #  вывести все средства

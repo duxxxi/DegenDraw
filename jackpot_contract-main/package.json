@@ -1,0 +1,30 @@
+{
+    "scripts": {
+        "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
+        "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
+        "cli": "tsx scripts/cli.ts",
+        "jackpot:init": "tsx scripts/cli.ts init",
+        "jackpot:start-round": "tsx scripts/cli.ts start-round",
+        "jackpot:end-round": "tsx scripts/cli.ts end-round",
+        "jackpot:fulfill-vrf": "tsx scripts/cli.ts fulfill-vrf",
+        "jackpot:claim-all": "tsx scripts/cli.ts claim-all",
+        "jackpot:bot": "tsx scripts/jackpot-bot.ts"
+    },
+    "dependencies": {
+        "@coral-xyz/anchor": "^0.31.1",
+        "@orao-network/solana-vrf": "^0.6.1",
+        "tweetnacl": "^1.0.3",
+        "tsx": "^4.7.0"
+    },
+    "devDependencies": {
+        "@types/bn.js": "^5.1.0",
+        "@types/chai": "^4.3.0",
+        "@types/mocha": "^9.0.0",
+        "@types/node": "^22.15.29",
+        "chai": "^4.3.4",
+        "mocha": "^9.0.3",
+        "prettier": "^2.6.2",
+        "ts-mocha": "^10.0.0",
+        "typescript": "^4.3.5"
+    }
+}
